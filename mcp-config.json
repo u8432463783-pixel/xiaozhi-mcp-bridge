@@ -1,0 +1,66 @@
+{
+  "mcpServers": {
+    "time-service": {
+      "name": "时间服务",
+      "description": "获取当前时间和日期信息",
+      "tools": [
+        {
+          "name": "get_current_time",
+          "description": "获取当前时间、日期、星期等信息",
+          "parameters": {}
+        }
+      ]
+    },
+    "weather-service": {
+      "name": "天气服务",
+      "description": "查询城市天气信息",
+      "tools": [
+        {
+          "name": "get_weather",
+          "description": "获取指定城市的天气信息",
+          "parameters": {
+            "city": {
+              "type": "string",
+              "description": "城市名称，如：北京、上海、广州"
+            }
+          }
+        }
+      ]
+    },
+    "gift-service": {
+      "name": "礼物推荐服务",
+      "description": "根据场合推荐合适的礼物",
+      "tools": [
+        {
+          "name": "recommend_gift",
+          "description": "根据送礼场合、预算、收礼人推荐合适的礼物",
+          "parameters": {
+            "occasion": {
+              "type": "string",
+              "description": "送礼场合：生日、节日、纪念日等"
+            },
+            "budget": {
+              "type": "string",
+              "description": "预算范围，如：100-500"
+            },
+            "recipient": {
+              "type": "string",
+              "description": "收礼人类型：朋友、恋人、家人、同事等"
+            }
+          }
+        }
+      ]
+    },
+    "joke-service": {
+      "name": "笑话服务",
+      "description": "讲一个笑话让你开心",
+      "tools": [
+        {
+          "name": "get_joke",
+          "description": "获取一个随机笑话",
+          "parameters": {}
+        }
+      ]
+    }
+  }
+}
